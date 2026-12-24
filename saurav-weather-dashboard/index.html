@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Live city weather and five-day forecast powered by Open-Meteo.">
+<title>Atmos — Weather Dashboard</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header><div class="shell nav"><a class="brand" href="#">a. atmos</a><span>● LIVE WEATHER / OPEN-METEO</span></div></header>
+<main class="shell">
+<section class="hero"><div><p class="eyebrow">YOUR DAILY WEATHER BRIEFING</p><h1>Find your<br><em>clear skies.</em></h1><p class="intro">A little more clarity for wherever the day takes you. Search a city to see what's happening now and what's ahead.</p></div>
+<div class="search-panel"><form id="search-form" role="search"><label for="city">Search a city</label><div class="search-row"><input id="city" type="search" placeholder="e.g. Surat, Tokyo, London" required><button>Search <span>↗</span></button></div></form>
+<div id="recent-area" hidden><p class="recent-label">RECENT SEARCHES</p><div id="recent-buttons" class="recent-buttons"></div></div></div></section>
+<p id="status" class="status" role="status" aria-live="polite">Search for a city to see its weather.</p>
+<section id="weather" hidden>
+<article class="current"><div class="current-head"><div><p class="eyebrow">CURRENT CONDITIONS</p><h2 id="place">—</h2><p id="local-time" class="muted"></p></div><span id="current-icon" class="big-icon" aria-hidden="true">☀</span></div>
+<div class="temperature" id="temperature">—°C</div><p id="condition" class="condition"></p>
+<div class="metrics"><div><small>WIND SPEED</small><strong id="wind">— km/h</strong></div><div><small>LOCAL TIME</small><strong id="clock">—</strong></div></div></article>
+<section class="forecast"><div class="section-head"><div><p class="eyebrow">LOOKING AHEAD</p><h2>5-day forecast<span>.</span></h2></div><small>Temperatures in °C</small></div><div id="forecast" class="forecast-grid"></div></section>
+</section>
+<div id="empty" class="empty"><span aria-hidden="true">✳</span><p>One search. Five days of perspective.</p></div>
+</main>
+<footer><div class="shell foot"><span>ATMOS / WEATHER, MADE SIMPLE</span><span>Data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span></div></footer>
+</body></html>

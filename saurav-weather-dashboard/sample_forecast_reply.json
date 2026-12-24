@@ -1,0 +1,55 @@
+{
+  "_note": "SAMPLE of the reply shape from the Open-Meteo forecast API. The weather values are made up: call the API for real data.",
+  "latitude": 18.5,
+  "longitude": 73.875,
+  "timezone": "Asia/Kolkata",
+  "utc_offset_seconds": 19800,
+  "current_units": {
+    "time": "iso8601",
+    "temperature_2m": "°C",
+    "wind_speed_10m": "km/h",
+    "weather_code": "wmo code"
+  },
+  "current": {
+    "time": "2026-12-07T10:00",
+    "temperature_2m": 24.6,
+    "wind_speed_10m": 8.3,
+    "weather_code": 1
+  },
+  "daily_units": {
+    "time": "iso8601",
+    "weather_code": "wmo code",
+    "temperature_2m_max": "°C",
+    "temperature_2m_min": "°C"
+  },
+  "daily": {
+    "time": [
+      "2026-12-07",
+      "2026-12-08",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-11"
+    ],
+    "weather_code": [
+      1,
+      2,
+      3,
+      61,
+      0
+    ],
+    "temperature_2m_max": [
+      29.8,
+      30.4,
+      28.9,
+      26.1,
+      29.2
+    ],
+    "temperature_2m_min": [
+      14.2,
+      15.0,
+      15.8,
+      16.3,
+      14.9
+    ]
+  }
+}
